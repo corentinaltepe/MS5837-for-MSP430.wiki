@@ -1,1 +1,1 @@
-adasd
+During Unit testing all resolution options were tested. There were 1000 acquisitions for each resolution value. Each acquisition is made with second order temperature compensation.  Pressure and temperature values for each measurement are saved and plotted via MatLab. 
