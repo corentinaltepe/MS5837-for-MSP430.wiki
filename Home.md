@@ -5,6 +5,7 @@ This code was written to interface any MSP430's I2C communication port to a pres
 The code is run, as an example, on the Green Bubbles DocuScooter Motherboard. But it can be ported to any MSP430 equipped with an I2C peripheral easily. Read more about Green Bubbles DocuScooter Motherboard and download its design documents on [www.corentinaltepe.com/blog/docuscooter-motherboard](http://www.corentinaltepe.com/blog/docuscooter-motherboard/).
 
 [Download Schematics (PDF, 114 kB)](http://www.corentinaltepe.com/wp-content/uploads/2016/10/20161010_MOTHERBOARD_SCHEMATICS_REV2.pdf)
+
 [Download Eagle Files (ZIP, 184 kB)](http://www.corentinaltepe.com/wp-content/uploads/2016/10/20161010_MOTHERBOARD_EAGLES_REV2.zip)
 
 Two additional components are needed for the library to work properly:
